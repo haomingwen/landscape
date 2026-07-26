@@ -1,0 +1,11 @@
+{
+  "_comment": "Edit the paths below to your checkpoints. 'base' is theta_5 (the base for ALL curves). Each pair is [theta_i, theta_i'] so delta_i = theta_i' - theta_i. delta_5 must be present and is treated as the headline curve.",
+  "base": "/data/models/sft/checkpoint-step-2500",
+  "pairs": {
+    "delta_1": ["/path/to/theta_1", "/path/to/theta_1_prime"],
+    "delta_2": ["/path/to/theta_2", "/path/to/theta_2_prime"],
+    "delta_3": ["/path/to/theta_3", "/path/to/theta_3_prime"],
+    "delta_4": ["/path/to/theta_4", "/path/to/theta_4_prime"],
+    "delta_5": ["/path/to/theta_5", "/path/to/theta_5_prime"]
+  }
+}
